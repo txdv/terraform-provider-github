@@ -213,6 +213,12 @@ func resourceGithubRepositoryRuleset() *schema.Resource {
 										Default:     false,
 										Description: "All conversations on code must be resolved before a pull request can be merged. Defaults to `false`.",
 									},
+									"automatic_copilot_code_review_enabled": {
+										Type:        schema.TypeBool,
+										Optional:    true,
+										Default:     false,
+										Description: "Whether GitHub Copilot automatic code review is enabled for pull requests that match this rule. When set to `true`, Copilot will automatically review and provide suggestions on pull requests. Defaults to `false`.",
+									},
 								},
 							},
 						},

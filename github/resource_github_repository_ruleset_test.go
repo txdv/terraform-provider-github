@@ -67,11 +67,12 @@ func TestGithubRepositoryRulesets(t *testing.T) {
 					}
 
 					pull_request {
-						required_approving_review_count   = 2
-						required_review_thread_resolution = true
-						require_code_owner_review         = true
-						dismiss_stale_reviews_on_push     = true
-						require_last_push_approval        = true
+						required_approving_review_count       = 2
+						required_review_thread_resolution     = true
+						require_code_owner_review             = true
+						dismiss_stale_reviews_on_push         = true
+						require_last_push_approval            = true
+						automatic_copilot_code_review_enabled = true
 					}
 
 					required_status_checks {
@@ -318,11 +319,12 @@ func TestGithubRepositoryRulesets(t *testing.T) {
 					required_signatures = false
 
 					pull_request {
-						required_approving_review_count   = 2
-						required_review_thread_resolution = true
-						require_code_owner_review         = true
-						dismiss_stale_reviews_on_push     = true
-						require_last_push_approval        = true
+						required_approving_review_count       = 2
+						required_review_thread_resolution     = true
+						require_code_owner_review             = true
+						dismiss_stale_reviews_on_push         = true
+						require_last_push_approval            = true
+						automatic_copilot_code_review_enabled = true
 					}
 
 					merge_queue {

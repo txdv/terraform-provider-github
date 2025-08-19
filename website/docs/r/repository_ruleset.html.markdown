@@ -176,6 +176,8 @@ The `rules` block supports the following:
 
 * `required_review_thread_resolution` - (Optional) (Boolean) All conversations on code must be resolved before a pull request can be merged. Defaults to `false`.
 
+* `automatic_copilot_code_review_enabled` - (Optional) (Boolean) Whether GitHub Copilot automatic code review is enabled for pull requests that match this rule. When set to `true`, Copilot will automatically review and provide suggestions on pull requests. Defaults to `false`.",
+
 #### rules.required_deployments ####
 
 * `required_deployment_environments` - (Required) (List of String) The environments that must be successfully deployed to before branches can be merged.
